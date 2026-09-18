@@ -570,7 +570,7 @@ function Hero() {
           <HeroCTA href="#work" variant="primary">
             View Projects <ArrowUpRight size={16} />
           </HeroCTA>
-          <HeroCTA href="/Yash-Goswami-Flutter-Developer-CV.pdf" variant="ghost" target="_blank">
+          <HeroCTA href="https://drive.google.com/file/d/1hLeUxyemvq-jDfL9fI_mB0xl-TfbsII9/view?usp=sharing" variant="ghost" target="_blank">
             <Download size={15} /> Resume
           </HeroCTA>
         </motion.div>
